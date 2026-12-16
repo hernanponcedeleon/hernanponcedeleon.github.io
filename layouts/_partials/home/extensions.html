@@ -1,0 +1,25 @@
+{{/* Overrides the theme hook inside the "about" block: shows the text of content/_index.md
+     under the name and icons, followed by the news from data/news.yaml. */}}
+{{ with site.Home.Content }}
+<div class="bio">{{ . }}</div>
+{{ end }}
+
+{{ with hugo.Data.news }}
+<div class="news">
+  <h2>News</h2>
+  <ul>
+    {{ $items := slice }}
+    {{ range . }}
+      {{ $d := string .date }}
+      {{ if eq (len $d) 7 }}{{ $d = printf "%s-01" $d }}{{ end }}
+      {{ $items = $items | append (dict "date" (time.AsTime $d) "text" .text) }}
+    {{ end }}
+    {{ range sort $items "date" "desc" }}
+    <li>
+      <time datetime="{{ .date.Format "2006-01" }}">{{ .date.Format "Jan 2006" }}</time>
+      <span>{{ .text | markdownify }}</span>
+    </li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}

@@ -1,0 +1,77 @@
+baseURL = "https://hernanponcedeleon.github.io/"
+locale = "en"
+title = "Hernán Ponce de León"
+theme = "hugo-coder"
+enableRobotsTXT = true
+
+# Only what this site uses; no taxonomies (tags/categories) pages.
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  author = "Hernán Ponce de León"
+  info = "Senior Graphics and Parallel Programming Architect @ NVIDIA"
+  description = "Hernán Ponce de León: programming languages, security and formal methods."
+  keywords = "formal methods,memory models,verification,programming languages,security"
+  # Name to highlight in author lists on the publications page.
+  me = "Hernán Ponce de León"
+  dateFormat = "2 January 2006"
+  since = 2014
+  colorScheme = "auto"          # follows the OS; the moon/sun button toggles it
+  hideColorSchemeToggle = false
+  customSCSS = ["scss/custom.scss"]
+
+  # Icons: https://fontawesome.com/search?ic=free (class names like "fa-brands fa-github")
+  [[params.social]]
+    name = "GitHub"
+    icon = "fa-brands fa-github fa-2x"
+    weight = 1
+    url = "https://github.com/hernanponcedeleon"
+  [[params.social]]
+    name = "Twitter"
+    icon = "fa-brands fa-x-twitter fa-2x"
+    weight = 2
+    url = "https://twitter.com/h_poncedeleon"
+  [[params.social]]
+    name = "LinkedIn"
+    icon = "fa-brands fa-linkedin fa-2x"
+    weight = 3
+    url = "https://www.linkedin.com/in/hernan-ponce-de-leon/"
+  # [[params.social]]
+  #   name = "Bluesky"
+  #   icon = "fa-brands fa-bluesky fa-2x"
+  #   weight = 4
+  #   url = "https://bsky.app/profile/..."
+  [[params.social]]
+    name = "Email"
+    icon = "fa-solid fa-envelope fa-2x"
+    weight = 5
+    url = "mailto:hernan.poncedeleon86@gmail.com"
+  # [[params.social]]
+  #   name = "Google Scholar"
+  #   icon = "fa-solid fa-graduation-cap fa-2x"
+  #   weight = 4
+  #   url = "https://scholar.google.com/citations?user=..."
+
+[menus]
+  [[menus.main]]
+    name = "About"
+    pageRef = "/"
+    weight = 10
+  [[menus.main]]
+    name = "Publications"
+    pageRef = "/publications"
+    weight = 20
+  [[menus.main]]
+    name = "Blog"
+    pageRef = "/blog"
+    weight = 40
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false   # the theme ships light and dark syntax colours
+
+[permalinks]
+  [permalinks.page]
+    blog = "/blog/:slug/"

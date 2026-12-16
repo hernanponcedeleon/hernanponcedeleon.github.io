@@ -1,0 +1,11 @@
+# News shown at the bottom of the About page, newest first (sorted by date).
+#
+# Fields:
+#   date  (required) "YYYY-MM" or "YYYY-MM-DD"; shown as e.g. "Dec 2026"
+#   text  (required) Markdown: *italics*, **bold**, [links](https://...)
+
+- date: "2026-09"
+  text: "Our paper *Should Linux Kernel Memory Model Dependencies Be Afraid of a Big Bad Optimizing Compiler?* was accepted at [ASPLOS 2027](https://www.asplos-conference.org/asplos2027/)."
+
+- date: "2026-09"
+  text: "I joined NVIDIA as a Senior Graphics and Parallel Programming Architect."

@@ -1,0 +1,34 @@
+{{ define "title" }}{{ .Title }} · {{ site.Title }}{{ end }}
+{{ define "content" }}
+<section class="container page">
+  <article>
+    <header><h1 class="title">{{ .Title }}</h1></header>
+    {{ .Content }}
+    {{ $me := site.Params.me }}
+    {{ $items := hugo.Data.publications | default slice }}
+    {{ $years := slice }}{{ range $items }}{{ $years = $years | append .year }}{{ end }}
+    {{ range sort ($years | uniq) "value" "desc" }}
+    {{ $year := . }}
+    <h2 class="year" id="y{{ $year }}">{{ $year }}</h2>
+    <ul class="pubs">
+      {{ range where $items "year" $year }}
+      <li>
+        <span class="pub-title">
+          {{ with or (and .pdf (printf "/pdfs/%s" .pdf | relURL)) .url }}<a href="{{ . }}">{{ end }}{{ .title }}{{ if or .pdf .url }}</a>{{ end }}
+        </span>
+        <span class="pub-authors">
+          {{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if eq $a $me }}<strong>{{ $a }}</strong>{{ else }}{{ $a }}{{ end }}{{ end }}
+        </span>
+        <span class="pub-meta">
+          <span class="venue">{{ .venue }}</span>
+          {{ with .note }}<span class="note">{{ . }}</span>{{ end }}
+          {{ with .pdf }}<a class="pill" href="{{ printf "/pdfs/%s" . | relURL }}"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF</a>{{ end }}
+          {{ with .url }}<a class="pill" href="{{ . }}"><i class="fa-solid fa-link" aria-hidden="true"></i> Link</a>{{ end }}
+        </span>
+      </li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </article>
+</section>
+{{ end }}

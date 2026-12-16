@@ -1,0 +1,10 @@
+{{- /* Returns the home page photo (front matter "photo", a path under assets/), auto-rotated and cropped to a 400x400 square anchored at the top (the theme shows it as a circle). */ -}}
+{{- $img := false -}}
+{{- with .Params.photo -}}
+  {{- with resources.Get . -}}
+    {{- $img = (.Filter images.AutoOrient).Fill "400x400 top jpg q82" -}}
+  {{- else -}}
+    {{- errorf "photo %q not found in assets/" . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $img -}}

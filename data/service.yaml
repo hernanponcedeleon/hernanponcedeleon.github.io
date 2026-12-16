@@ -1,0 +1,21 @@
+# Program committees and similar service. The page groups entries by year
+# (newest first) and keeps the order given here within a year.
+- { year: 2027, event: SVCOMP 2027, url: "https://sv-comp.sosy-lab.org/2027/", role: Program Committee / Jury }
+- { year: 2026, event: OOPSLA 2026, url: "https://2026.splashcon.org/track/OOPSLA", role: Program Committee }
+- { year: 2026, event: SVCOMP 2026, url: "https://sv-comp.sosy-lab.org/2026/", role: Program Committee / Jury }
+- { year: 2025, event: SVCOMP 2025, url: "https://sv-comp.sosy-lab.org/2025/", role: Program Committee / Jury }
+- { year: 2024, event: SVCOMP 2024, url: "https://sv-comp.sosy-lab.org/2024/", role: Program Committee / Jury }
+- { year: 2023, event: SVCOMP 2023, url: "https://sv-comp.sosy-lab.org/2023/", role: Program Committee / Jury }
+- { year: 2023, event: ECOOP 2023, url: "https://2023.ecoop.org/", role: Artifact Evaluation Chair }
+- { year: 2022, event: PLDI 2022, url: "https://pldi22.sigplan.org", role: Artifact Evaluation Committee }
+- { year: 2022, event: SVCOMP 2022, url: "https://sv-comp.sosy-lab.org/2022/", role: Program Committee / Jury }
+- { year: 2022, event: USENIX Security 2022, url: "https://www.usenix.org/conference/usenixsecurity22", role: Artifact Evaluation Committee }
+- { year: 2022, event: POPL 2022, url: "https://popl22.sigplan.org", role: Artifact Evaluation Committee }
+- { year: 2021, event: PLAS 2021, url: "https://plas21.software.imdea.org", role: Program Committee }
+- { year: 2021, event: S&P 2021, url: "https://www.ieee-security.org/TC/SP2021/index.html", role: Shadow Program Committee }
+- { year: 2021, event: PLDI 2021, url: "https://pldi21.sigplan.org", role: Artifact Evaluation Committee }
+- { year: 2021, event: SVCOMP 2021, url: "https://sv-comp.sosy-lab.org/2021/", role: Program Committee / Jury }
+- { year: 2020, event: OOPSLA 2020, url: "https://2020.splashcon.org/track/splash-2020-oopsla", role: Artifact Evaluation Committee }
+- { year: 2020, event: PLDI 2020, url: "https://conf.researchr.org/home/pldi-2020", role: Artifact Evaluation Committee }
+- { year: 2020, event: SVCOMP 2020, url: "https://sv-comp.sosy-lab.org/2020/", role: Program Committee / Jury }
+- { year: 2020, event: POPL 2020, url: "https://popl20.sigplan.org", role: Artifact Evaluation Committee }

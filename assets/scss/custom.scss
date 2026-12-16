@@ -1,0 +1,124 @@
+// Site-specific additions on top of the hugo-coder theme.
+// Colours follow the theme: light by default, dark for .colorscheme-dark
+// and for .colorscheme-auto when the OS prefers dark.
+
+$muted: #6b6b6b;
+$muted-dark: #a0a0a0;
+$line: #e0e0e0;
+$line-dark: #3a3a3a;
+$accent: #1565c0;
+$accent-dark: #42a5f5;
+$badge-bg: #e3edf9;
+$badge-bg-dark: #1c2a3a;
+
+@mixin dark {
+  body.colorscheme-dark & { @content; }
+  @media (prefers-color-scheme: dark) {
+    body.colorscheme-auto & { @content; }
+  }
+}
+
+// ---------- Home ----------
+.centered:has(> .bio) { flex-direction: column; }
+.bio {
+  max-width: 70rem;
+  margin-top: 2.4rem;
+  font-size: 1.8rem;
+  line-height: 1.7;
+}
+
+.news {
+  width: 100%;
+  max-width: 70rem;
+  margin-top: 2rem;
+  text-align: left;
+  font-size: 1.7rem;
+  h2 {
+    font-size: 2rem;
+    margin: 0 0 .8rem;
+    padding-bottom: .4rem;
+    border-bottom: 1px solid $line;
+    @include dark { border-color: $line-dark; }
+  }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li {
+    display: flex;
+    gap: 1.6rem;
+    padding: .6rem 0;
+    line-height: 1.6;
+    @media only screen and (max-width: 768px) { flex-direction: column; gap: 0; }
+  }
+  time {
+    flex: none;
+    width: 8rem;
+    color: $muted;
+    font-variant-numeric: tabular-nums;
+    @include dark { color: $muted-dark; }
+  }
+}
+
+// ---------- Publications / service ----------
+.page h2.year {
+  font-size: 1.8rem;
+  color: $muted;
+  border-bottom: 1px solid $line;
+  padding-bottom: .4rem;
+  margin: 3.2rem 0 .8rem;
+  @include dark { color: $muted-dark; border-color: $line-dark; }
+}
+
+.pubs, .service {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  li { margin: 0; }
+  li + li {
+    border-top: 1px dashed $line;
+    @include dark { border-color: $line-dark; }
+  }
+}
+
+.pubs li { padding: 1.2rem 0; }
+.pub-title { display: block; font-weight: 700; line-height: 1.4; }
+.pub-authors {
+  display: block;
+  color: $muted;
+  font-size: .92em;
+  @include dark { color: $muted-dark; }
+  strong { color: #212121; @include dark { color: #dadada; } }
+}
+.pub-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem;
+  margin-top: .5rem;
+  font-size: 1.3rem;
+}
+.venue {
+  background: $badge-bg;
+  color: $accent;
+  font-weight: 700;
+  padding: .1rem .7rem;
+  border-radius: 4px;
+  @include dark { background: $badge-bg-dark; color: $accent-dark; }
+}
+.pill {
+  border: 1px solid $line;
+  padding: .05rem .7rem;
+  border-radius: 4px;
+  @include dark { border-color: $line-dark; }
+}
+
+.service li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .2rem 1.6rem;
+  padding: .8rem 0;
+}
+.service .role {
+  color: $muted;
+  font-size: .92em;
+  @include dark { color: $muted-dark; }
+}

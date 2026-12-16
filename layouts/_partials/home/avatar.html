@@ -1,0 +1,4 @@
+{{/* Overrides the theme: uses the auto-resized photo from content/_index.md (front matter "photo"). */}}
+{{ with partial "photo.html" site.Home }}
+  <div class="avatar"><img src="{{ .RelPermalink }}" alt="{{ site.Params.author }}" width="{{ .Width }}" height="{{ .Height }}"></div>
+{{ end }}

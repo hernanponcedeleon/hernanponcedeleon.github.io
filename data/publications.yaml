@@ -1,0 +1,175 @@
+# One entry per publication; the page groups them by year (newest first)
+# and keeps the order given here within a year.
+#
+# Fields:
+#   title   (required)
+#   authors (required) list; the name in params.me (hugo.toml) is highlighted
+#   venue   (required) short venue name shown as a badge
+#   year    (required)
+#   pdf     optional, file name in static/pdfs/
+#   url     optional, external link (DOI, arXiv, ...)
+#   note    optional, extra text after the venue (e.g. "Distinguished Paper")
+
+- title: "Should Linux Kernel Memory Model Dependencies Be Afraid of a Big Bad Optimizing Compiler?"
+  authors: [Sebastian Reimers, Martin Fink, Marco Elver, Hernán Ponce de León, Dennis Sprokholt, Pramod Bhatotia]
+  venue: ASPLOS
+  year: 2027
+  pdf: asplos2027.pdf
+
+- title: "Recurrence Sets for Proving Fair Non-termination under Axiomatic Memory Consistency Models"
+  authors: [Thomas Haas, Roland Meyer, Hernán Ponce de León, Andrés Lomelí Garduño]
+  venue: POPL
+  year: 2026
+  pdf: popl2026.pdf
+
+- title: "Towards Unified Analysis of GPU Consistency"
+  authors: [Haining Tong, Natalia Gavrilenko, Hernán Ponce de León, Keijo Heljanko]
+  venue: ASPLOS
+  year: 2024
+  pdf: asplos2024.pdf
+
+- title: "Static Analysis of Memory Models for SMT Encodings"
+  authors: [Thomas Haas, René Maseli, Roland Meyer, Hernán Ponce de León]
+  venue: OOPSLA
+  year: 2023
+  pdf: oopsla2023.pdf
+
+- title: "CAAT: Consistency as a Theory"
+  authors: [Thomas Haas, Roland Meyer, Hernán Ponce de León]
+  venue: OOPSLA
+  year: 2022
+  pdf: oopsla2022.pdf
+
+- title: "Verifying and Optimizing Compact NUMA-Aware Locks on Weak Memory Models"
+  authors: [Antonio Paolillo, Hernán Ponce de León, Thomas Haas, Diogo Behrens, Rafael Chehab, Ming Fu, Roland Meyer]
+  venue: Technical Report
+  year: 2022
+  pdf: cna-verification.pdf
+
+- title: "Cats vs. Spectre: An Axiomatic Approach to Modeling Speculative Execution Attacks"
+  authors: [Hernán Ponce de León, Johannes Kinder]
+  venue: S&P
+  year: 2022
+  pdf: oakland2022.pdf
+
+- title: "Dartagnan: SMT-based Violation Witness Validation (Competition Contribution)"
+  authors: [Hernán Ponce de León, Thomas Haas, Roland Meyer]
+  venue: TACAS
+  year: 2022
+  pdf: svcomp2022.pdf
+
+- title: "Dartagnan: Leveraging Compiler Optimizations and the Price of Precision (Competition Contribution)"
+  authors: [Hernán Ponce de León, Thomas Haas, Roland Meyer]
+  venue: TACAS
+  year: 2021
+  pdf: svcomp2021.pdf
+
+- title: "Automatic Decomposition of Petri Nets into Automata Networks - A Synthetic Account"
+  authors: [Pierre Bouvier, Hubert Garavel, Hernán Ponce de León]
+  venue: Petri Nets
+  year: 2020
+  pdf: pn2020.pdf
+
+- title: "Dartagnan: Bounded Model Checking for Weak Memory Models (Competition Contribution)"
+  authors: [Hernán Ponce de León, Florian Furbach, Keijo Heljanko, Roland Meyer]
+  venue: TACAS
+  year: 2020
+  pdf: svcomp20.pdf
+
+- title: "BMC for Weak Memory Models: Relation Analysis for Compact SMT Encodings"
+  authors: [Natalia Gavrilenko, Hernán Ponce de León, Florian Furbach, Keijo Heljanko, Roland Meyer]
+  venue: CAV
+  year: 2019
+  pdf: cav2019.pdf
+
+- title: "Compact and efficiently verifiable models for concurrent systems"
+  authors: [Hernán Ponce de León, Andrey Mokhov]
+  venue: Formal Methods Syst. Des.
+  year: 2018
+  pdf: fmsd2018.pdf
+
+- title: "Incorporating negative information to process discovery of complex systems"
+  authors: [Hernán Ponce de León, Lucio Nardelli, Josep Carmona, Seppe K. L. M. vanden Broucke]
+  venue: Inf. Sci.
+  year: 2018
+  pdf: infsci2017.pdf
+
+- title: "BMC with Memory Models as Modules"
+  authors: [Hernán Ponce de León, Florian Furbach, Keijo Heljanko, Roland Meyer]
+  venue: FMCAD
+  year: 2018
+  pdf: fmcad2018.pdf
+
+- title: "Minimizing Test Suites with Unfoldings of Multithreaded Programs"
+  authors: [Olli Saarikivi, Hernán Ponce de León, Kari Kähkönen, Keijo Heljanko, Javier Esparza]
+  venue: ACM Trans. Embed. Comput. Syst.
+  year: 2017
+  pdf: tecs2016.pdf
+
+- title: "Portability Analysis for Weak Memory Models. PORTHOS: One Tool for all Models"
+  authors: [Hernán Ponce de León, Florian Furbach, Keijo Heljanko, Roland Meyer]
+  venue: SAS
+  year: 2017
+  pdf: sas2017.pdf
+
+- title: "Model-based testing for concurrent systems: unfolding-based test selection"
+  authors: [Hernán Ponce de León, Stefan Haar, Delphine Longuet]
+  venue: Int. J. Softw. Tools Technol. Transf.
+  year: 2017
+  pdf: sttt2017.pdf
+
+- title: "Unfolding Based Minimal Test Suites for Testing Multithreaded Programs"
+  authors: [Hernán Ponce de León, Olli Saarikivi, Kari Kähkönen, Keijo Heljanko, Javier Esparza]
+  venue: ACSD
+  year: 2016
+  pdf: acsd2016.pdf
+
+- title: "Unfolding-Based Process Discovery"
+  authors: [Hernán Ponce de León, César Rodríguez, Josep Carmona, Keijo Heljanko, Stefan Haar]
+  venue: ATVA
+  year: 2015
+  pdf: atva2015.pdf
+
+- title: "POD - A Tool For Process Discovery Using Partial Orders and Independence Information"
+  authors: [Hernán Ponce de León, César Rodríguez, Josep Carmona]
+  venue: BPM (Demos)
+  year: 2015
+  pdf: bpmtool.pdf
+
+- title: "Incorporating Negative Information in Process Discovery"
+  authors: [Hernán Ponce de León, Josep Carmona, Seppe K. L. M. vanden Broucke]
+  venue: BPM
+  year: 2015
+  pdf: bpm2015.pdf
+
+- title: "Building Bridges Between Sets of Partial Orders"
+  authors: [Hernán Ponce de León, Andrey Mokhov]
+  venue: LATA
+  year: 2015
+  pdf: lata2015.pdf
+
+- title: "Test Case Generation for Concurrent Systems Using Event Structures"
+  authors: [Konstantinos Athanasiou, Hernán Ponce de León, Stefan Schwoon]
+  venue: TAP@STAF
+  year: 2015
+  pdf: tap2015.pdf
+
+- title: "Model-based testing for concurrent systems with labelled event structures"
+  authors: [Hernán Ponce de León, Stefan Haar, Delphine Longuet]
+  venue: Softw. Test. Verification Reliab.
+  year: 2014
+
+- title: "Distributed Testing of Concurrent Systems: Vector Clocks to the Rescue"
+  authors: [Hernán Ponce de León, Stefan Haar, Delphine Longuet]
+  venue: ICTAC
+  year: 2014
+
+- title: "Unfolding-Based Test Selection for Concurrent Conformance"
+  authors: [Hernán Ponce de León, Stefan Haar, Delphine Longuet]
+  venue: ICTSS
+  year: 2013
+
+- title: "Conformance Relations for Labeled Event Structures"
+  authors: [Hernán Ponce de León, Stefan Haar, Delphine Longuet]
+  venue: TAP@TOOLS
+  year: 2012

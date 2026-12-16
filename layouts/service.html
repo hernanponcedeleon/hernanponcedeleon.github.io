@@ -1,0 +1,23 @@
+{{ define "title" }}{{ .Title }} · {{ site.Title }}{{ end }}
+{{ define "content" }}
+<section class="container page">
+  <article>
+    <header><h1 class="title">{{ .Title }}</h1></header>
+    {{ .Content }}
+    {{ $items := hugo.Data.service | default slice }}
+    {{ $years := slice }}{{ range $items }}{{ $years = $years | append .year }}{{ end }}
+    {{ range sort ($years | uniq) "value" "desc" }}
+    {{ $year := . }}
+    <h2 class="year" id="y{{ $year }}">{{ $year }}</h2>
+    <ul class="service">
+      {{ range where $items "year" $year }}
+      <li>
+        {{ with .url }}<a href="{{ . }}">{{ end }}{{ .event }}{{ if .url }}</a>{{ end }}
+        <span class="role">{{ .role }}</span>
+      </li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </article>
+</section>
+{{ end }}
